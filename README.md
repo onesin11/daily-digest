@@ -30,6 +30,8 @@ Daily curated digest of community posts on free cloud resources, AI coding agent
 按日期倒序，每条一行：日期 · 主题 · 标题。
 
 <!-- INDEX:START -->
+- 2026-11-28 · ai-agents · [Claude Code 2.1.332 和 Codex 0.172：压缩反复失败不再直接中断、钩子刷屏不再卡死，codex exec resume 续跑保留权限和目录](ai-agents/2026-11-28-claude-code-2-1-332-codex-0-172.md)
+- 2026-11-28 · ai-agents · [“AI 让自建服务又好玩了”：配置全进 Git、让代理改仓库再自动部署，HN 头条 1120 分，评论区提醒补丁和爬虫负担](ai-agents/2026-11-28-ai-made-self-hosting-fun-again.md)
 - 2026-11-22 · ai-agents · [便宜的模型接口在漏你的提示词：Dragos 用 200 万条“诱饵提示”查出 3 家服务商被入侵，OpenRouter 下架 3 家、撤掉 125 个 ZDR 接口](ai-agents/2026-11-22-inference-provider-prompt-leaks.md)
 - 2026-11-21 · ai-agents · [Inkling 2 Mini：Apache 2.0 开源、约 20GB 能在笔记本上跑的编程代理模型，同尺寸开源模型里编程榜第一](ai-agents/2026-11-21-inkling-2-mini.md)
 - 2026-11-21 · a-share-quant · [AKShare 1.20.6x 连着几个不兼容改动：新浪日线接口改名、12 个接口改返回表格，升级前先查一遍旧接口名](a-share-quant/2026-11-21-akshare-1-20-breaking-renames.md)
