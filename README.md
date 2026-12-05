@@ -30,6 +30,7 @@ Daily curated digest of community posts on free cloud resources, AI coding agent
 按日期倒序，每条一行：日期 · 主题 · 标题。
 
 <!-- INDEX:START -->
+- 2026-12-05 · ai-agents · [Claude Code 2.1.333 到 2.1.337：2.1.335 会话会不报错就不回话，2.1.333 起 `--allowedTools` 写旧名会启动失败，2.1.337 起 `claude -p` 退出码有变；stable 仍是 2.1.332](ai-agents/2026-12-05-claude-code-2-1-333-to-337.md)
 - 2026-12-05 · free-cloud · [预算提醒不是刹车：GCP“20 分钟提醒”晚了将近 10 小时，账单约 7.6 万加元；Vertex、Gemini API、Cloud Run 现在能设花费上限，甲骨文预算每 24 小时才算一次](free-cloud/2026-12-05-budget-alerts-are-not-caps.md)
 - 2026-12-05 · ai-agents · [Qwen4-35B-A3B 开源：Apache 2.0、每次只激活 3B，能接 Qoder CLI、Qwen Code；4 位量化也要约 36GB 内存](ai-agents/2026-12-05-qwen4-35b-a3b.md)
 - 2026-11-28 · ai-agents · [Claude Code 2.1.332 和 Codex 0.172：压缩反复失败不再直接中断、钩子刷屏不再卡死，codex exec resume 续跑保留权限和目录](ai-agents/2026-11-28-claude-code-2-1-332-codex-0-172.md)
