@@ -30,6 +30,7 @@ Daily curated digest of community posts on free cloud resources, AI coding agent
 按日期倒序，每条一行：日期 · 主题 · 标题。
 
 <!-- INDEX:START -->
+- 2026-12-12 · free-cloud · [Railway 免费档从每月 1 美元涨到 5 美元：不绑卡、每月重置，服务闲置会休眠；静态网站另外完全免费](free-cloud/2026-12-12-railway-free-plan-5-dollars.md)
 - 2026-12-12 · ai-agents · [GPT-6.3 Astra 上线 Codex：API 价格不变、会员用量翻 3 倍，新“持久模式”能一跑 24 小时，无人值守前先看超时和花费](ai-agents/2026-12-12-gpt-6-3-astra-codex.md)
 - 2026-12-12 · ai-agents · [Crush v1.0：单文件终端编程代理出正式版，能把真终端的键盘交给人输密码和两步验证，压缩改成近的原样留、远的才摘要](ai-agents/2026-12-12-crush-v1.md)
 - 2026-12-05 · ai-agents · [Claude Code 2.1.333 到 2.1.337：2.1.335 会话会不报错就不回话，2.1.333 起 `--allowedTools` 写旧名会启动失败，2.1.337 起 `claude -p` 退出码有变；stable 仍是 2.1.332](ai-agents/2026-12-05-claude-code-2-1-333-to-337.md)
