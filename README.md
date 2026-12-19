@@ -30,6 +30,7 @@ Daily curated digest of community posts on free cloud resources, AI coding agent
 按日期倒序，每条一行：日期 · 主题 · 标题。
 
 <!-- INDEX:START -->
+- 2026-12-19 · ai-agents · [Gemini Helium 发布：免费档能用，比 Hydrogen 省 40% 输出 token；换模型前先看 PDF 和输出上限两处变化](ai-agents/2026-12-19-gemini-helium.md)
 - 2026-12-12 · free-cloud · [Railway 免费档从每月 1 美元涨到 5 美元：不绑卡、每月重置，服务闲置会休眠；静态网站另外完全免费](free-cloud/2026-12-12-railway-free-plan-5-dollars.md)
 - 2026-12-12 · ai-agents · [GPT-6.3 Astra 上线 Codex：API 价格不变、会员用量翻 3 倍，新“持久模式”能一跑 24 小时，无人值守前先看超时和花费](ai-agents/2026-12-12-gpt-6-3-astra-codex.md)
 - 2026-12-12 · ai-agents · [Crush v1.0：单文件终端编程代理出正式版，能把真终端的键盘交给人输密码和两步验证，压缩改成近的原样留、远的才摘要](ai-agents/2026-12-12-crush-v1.md)
