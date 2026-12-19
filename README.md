@@ -30,6 +30,8 @@ Daily curated digest of community posts on free cloud resources, AI coding agent
 按日期倒序，每条一行：日期 · 主题 · 标题。
 
 <!-- INDEX:START -->
+- 2026-12-19 · ai-agents · [Claude Code 2.1.339–2.1.353 和 Codex 0.175–0.179：`claude -p` 空结果和续跑丢上文修了，Codex `-c` 只认旧键名、默认模型换成 GPT-6.3 Astra](ai-agents/2026-12-19-claude-code-2-1-353-codex-0-179.md)
+- 2026-12-19 · a-share-quant · [Vibe-Quant：把仓库交给 AI 代理就能本机做 A 股日频回测，41 条策略、65 个因子；有选择偏差，只许个人非商业使用](a-share-quant/2026-12-19-vibe-quant.md)
 - 2026-12-19 · ai-agents · [Gemini Helium 发布：免费档能用，比 Hydrogen 省 40% 输出 token；换模型前先看 PDF 和输出上限两处变化](ai-agents/2026-12-19-gemini-helium.md)
 - 2026-12-12 · free-cloud · [Railway 免费档从每月 1 美元涨到 5 美元：不绑卡、每月重置，服务闲置会休眠；静态网站另外完全免费](free-cloud/2026-12-12-railway-free-plan-5-dollars.md)
 - 2026-12-12 · ai-agents · [GPT-6.3 Astra 上线 Codex：API 价格不变、会员用量翻 3 倍，新“持久模式”能一跑 24 小时，无人值守前先看超时和花费](ai-agents/2026-12-12-gpt-6-3-astra-codex.md)
